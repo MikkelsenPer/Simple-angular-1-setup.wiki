@@ -106,7 +106,8 @@ This project also uses ng-routevand in angular 1.5 ngRoute is separated from the
 # VIEW THE PROJECT IN A BROWSER
 Start the gulp task ‘serve’ and you should see the angular app in a browser.
 
- In the commandline (project root) write: `gulp serve`
+ In the commandline (project root) write: `gulp serve`. This will start the browser with the angular application.
+
 ![Angular app running on localhost](https://github.com/MikkelsenPer/Simple-angular-1-setup/blob/master/angular.jpg)
 
  
