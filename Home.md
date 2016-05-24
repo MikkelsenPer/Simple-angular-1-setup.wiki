@@ -2,6 +2,7 @@
 
 ## Setup the basic environment
 First you need to setup the environment – you need a package manager that makes it possible to install dependencies. For this we use npm. NPM is part of the Node.js installation. So the first thing you need to do is to install node.js:
+
 Link to node.js: [NodeJS](https://nodejs.org/en/)
 -during the installation you might have to choose if the product should be used from
 command line and that it should be on the $Path – say yes to this part if you are asked
