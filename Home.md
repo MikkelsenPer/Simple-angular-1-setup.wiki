@@ -4,7 +4,8 @@
 First you need to setup the environment – you need a package manager that makes it possible to install dependencies. For this we use npm. NPM is part of the Node.js installation. So the first thing you need to do is to install node.js:
 
 Link to node.js: [NodeJS](https://nodejs.org/en/)
--during the installation you might have to choose if the product should be used from
+
+During the installation you might have to choose if the product should be used from
 command line and that it should be on the $Path – say yes to this part if you are asked
 For this project nodejs 4.4 version has been used. 
 You will see that some projects also use the package manager ‘bower’. This project will not use ‘bower’ but the concept is the same as for npm. You have the same commands in ‘bower’ as you have in npm but for this project all the packages are available through npm. 
@@ -21,6 +22,7 @@ In the commandline (project root) write:
 
 ## IDE
 You will also need an IDE for working with Angular. For this project ‘Sublime Text’ has been used. 
+
 	Link to [Sublime Text](https://www.sublimetext.com/).
 
 
@@ -37,7 +39,8 @@ Let’s start by creating a file for npm configuration. This is done by opening 
  
 In the commandline (project root) write: `npm init`
 
-This will walk you through setting the configuration file up – you can just press enter to all the questions and use the defaults – except for the entrypoint type `app/app.js` instead. 
+This will walk you through setting the configuration file up – you can just press enter to all the questions and use the defaults.
+    Except for the entrypoint type `app/app.js` instead. 
 If everything goes well you should see a new file package.json in the root folder. This folder contains the basic npm configuration for the project. 
 
     {
